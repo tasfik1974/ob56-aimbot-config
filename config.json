@@ -1,11 +1,7 @@
 {
   "version": "7.2",
-  "pattern": "FF 00 00 00 ... A5 43",
+  "pattern": "FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ?? ?? ?? ?? 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ?? ?? ?? ?? 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? 00 00 00 00 ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? 00 00 00 00 00 00 00 00 00 00 00 00 00 00 A5 43",
   "read_offset": "0xB1",
   "write_offset": "0xB5",
-  "process_name": "HD-Player",
-  "exe_sha256": "",
-  "exe_url": "https://raw.githubusercontent.com/YOUR_USER/YOUR_REPO/main/releases/OB56Aimbot.exe",
-  "helper_url": "https://raw.githubusercontent.com/YOUR_USER/YOUR_REPO/main/releases/OB56UpdateHelper.exe",
-  "force_update": false
+  "process_name": "HD-Player"
 }
